@@ -10,7 +10,7 @@
   <main>
     <a class="back" href="index.html">← Back</a>
     <h1>Privacy Policy</h1>
-    <p class="last-updated">Last updated: July 30, 2026</p>
+    <p class="last-updated">Last updated: August 14, 2026</p>
 
     <p class="intro">
       This Privacy Policy explains how Ripe ("we," "us," or "our") collects, uses,
@@ -51,9 +51,9 @@
     <p>We do not use your data for targeted advertising, and we never sell your information to third parties.</p>
 
     <h2>3. Information Sharing &amp; Service Providers</h2>
-    <p><strong>With friends you choose:</strong> Your display name, profile photo, and climbing plans are visible to your mutual friends within the app. With the optional Discover Climbers feature (below), a limited preview may also be visible to non-friends who opt in.</p>
+    <p><strong>Your profile:</strong> Your display name, profile photo, handle, selected area, and any climbing-profile details you choose to save are visible to other signed-in climbers. Your streak, session history, favorite gyms, and best buddies remain visible only to mutual friends. With the optional Discover Climbers feature (below), limited plan details may also be visible to opted-in non-friends.</p>
     <p><strong>Direct messages:</strong> One-to-one messages are visible only to the two participants, unless a participant reports a message for safety review. New messages can be sent only while both people are active friends. Ending a friendship makes the existing history read-only; blocking hides the conversation and stops new messages and notifications.</p>
-    <p><strong>Discover Climbers (optional, off by default):</strong> If you turn on Discover Climbers and share a plan at a gym, your display name, profile photo, planned time block, and climb type become visible to other climbers who have also turned on Discover Climbers and have a plan at the same gym — even if you are not friends. Discovery is symmetric: you are only visible to others while you are discoverable yourself, and you only ever see people who have opted in too. Users you have blocked are never shown to you, and you are never shown to them. You can turn Discover Climbers off at any time in Settings, which stops sharing your future plans.</p>
+    <p><strong>Discover Climbers (optional, off by default):</strong> If you turn on Discover Climbers, you can browse limited gym-plan previews shared by other opted-in climbers across your selected metro; you do not need a plan at the same gym. When you share a plan with &quot;Climbers here&quot; visibility, your display name, profile photo, gym, climb type, and planned time block or actual session start time become visible to those opted-in climbers — even if you are not friends. Discovery is symmetric at the account level, and each visible plan must also be shared to Climbers here. Only participants who independently meet those requirements are shown or counted. Users you have blocked are never shown to you, and you are never shown to them. You can turn Discover Climbers off at any time in Settings, which stops your plans from appearing in discovery.</p>
     <p><strong>Service providers we use:</strong> The following providers process data to operate Ripe. Their handling of data is also governed by their applicable terms and privacy commitments.</p>
     <ul>
       <li><strong>Supabase</strong> (supabase.com) — backend infrastructure for authentication, database, and photo storage.</li>
@@ -62,7 +62,7 @@
       <li><strong>Sentry</strong> (sentry.io) — crash and error diagnostics.</li>
       <li><strong>Expo Push Service and Apple Push Notification service</strong> — delivery of optional push notifications using a device push token and the notification content. Expo does not persist notification content after delivery.</li>
       <li><strong>Resend</strong> (resend.com) — delivery of safety-report and feedback notices to our moderation and support inboxes. These notices may include the submitted content, relevant account details, and app/device details needed for review.</li>
-      <li><strong>Google Cloud Vision</strong> — automated screening of uploaded photos for unsafe content. For the immediate-response operation Ripe uses, Google processes image data in memory and does not persist it to disk; Google may temporarily log request metadata such as request time and size.</li>
+      <li><strong>Google Cloud Vision</strong> — AI-assisted automated screening of uploaded photos for unsafe content. For the immediate-response operation Ripe uses, Google processes image data in memory and does not persist it to disk; Google may temporarily log request metadata such as request time and size.</li>
     </ul>
     <p><strong>Legal requirements:</strong> We may disclose your information if required to do so by law or in response to valid legal process.</p>
     <p>We do not share your information with advertisers, data brokers, or any other third parties beyond the above. We do not engage in cross-app tracking and do not link your data with data from other companies' apps or websites.</p>
@@ -73,14 +73,14 @@
       <li>Direct messages are retained as shared history while at least one participant's account remains active. Ending a friendship does not delete that history.</li>
       <li>Your profile, session history, and memory vault photos are retained until you delete your account.</li>
       <li>Safety reports and the snapshots needed to review them are retained in Ripe's database for up to 24 months. If either account is deleted sooner, its account reference is removed immediately. Copies already delivered to our moderation inbox and email provider follow the retention settings and legal obligations applicable to those systems.</li>
-      <li>On account deletion, your login, email, friendships, current and future plans, avatar, solo-session photos, waitlist entry, feedback record, and user-specific notification and app state are erased from Ripe's active product database. Co-owned content — including the other participant's copy of shared-session photos and direct messages — is retained for that participant, with your identity shown as "Deleted climber" and a neutral avatar. A direct conversation is deleted after both participants delete their accounts. Safety reports follow the separate retention rule above. Copies already delivered to support or moderation systems, and limited security or backup records, may remain until those systems' retention periods expire. Your @handle is released after a 90-day hold.</li>
+      <li>On account deletion, your login, email, friendships, current and future plans, avatar, waitlist entry, feedback record, and user-specific notification and app state are erased from Ripe's active product database. The original bytes of every session photo you uploaded are deleted. Solo memories are removed; in shared memories, each photo you uploaded is replaced by a neutral placeholder so the remaining participants' album keeps its layout. Photos uploaded by other participants remain unchanged. Direct-message text you authored is replaced with “Message deleted”; the other participant's messages remain unchanged. Your identity on retained shared history is shown as "Deleted climber" with a neutral avatar. A direct conversation is deleted after both participants delete their accounts. Safety reports follow the separate retention rule above. Copies already delivered to support or moderation systems, and limited security or backup records, may remain until those systems' retention periods expire. Your @handle is released after a 90-day hold.</li>
     </ul>
 
     <h2>5. Your Rights &amp; Choices</h2>
     <ul>
       <li><strong>Access:</strong> You can view your data within the app at any time.</li>
       <li><strong>Correction:</strong> You can update your display name, @handle, and photo from Edit Profile.</li>
-      <li><strong>Deletion:</strong> You can delete your account from Profile → Settings → Delete account. This erases your login, profile, friendships, upcoming plans, avatar, and solo-session photos; co-owned shared-session content and direct messages are retained for the other participant (see Data Retention above).</li>
+      <li><strong>Deletion:</strong> You can permanently delete your account from Profile → Settings → Delete account. Your original photo uploads and the text of direct messages you authored are removed as described above; other participants' content remains unchanged.</li>
       <li><strong>Notifications:</strong> You may disable push notifications at any time in your device's Settings app.</li>
       <li><strong>Location:</strong> You may revoke location permission at any time in your device's Settings app. You can still select your metro area manually, but location-based area detection and map centering will be unavailable.</li>
     </ul>
